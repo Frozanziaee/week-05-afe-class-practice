@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  padding: 40px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+input {
+  width: 250px;
+  padding: 10px;
+}
+
+.filters {
+  margin: 20px 0;
+}
+
+button {
+  margin-right: 10px;
+  padding: 10px 16px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.students-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 220px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow:
+    0 4px 10px rgba(0,0,0,0.1);
+}
